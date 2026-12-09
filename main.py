@@ -25,5 +25,6 @@ if modus == 1:
     spieler.spielen()
 else:
     ki = KI_Spieler(anzahl)
-    ki.trainieren(5000 * 2 ** (anzahl - 3))     # mehr Scheiben -> mehr Training
+    ki.trainieren(100 * 2 ** (anzahl - 3))     # mehr Scheiben -> mehr Training
+    ki.lernkurve_zeigen()
     ki.vorfuehren()
